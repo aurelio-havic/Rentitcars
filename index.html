@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RENTITCARS — Premium Sportwagen Vermietung</title>
+    <meta name="description" content="Premium Sportwagen mieten. AMG, BMW M, Audi RS und Porsche. Vollkasko inklusive. Ab 3 Stunden buchbar." />
+    <meta name="author" content="RENTITCARS" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet" />
+
+    <meta property="og:title" content="RENTITCARS — Premium Sportwagen Vermietung" />
+    <meta property="og:description" content="AMG, BMW M, Audi RS, Porsche. Premium Sportwagen mieten." />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+
+  <body>
+    <!-- Netlify form detection (hidden static forms) -->
+    <form name="mietanfrage" netlify netlify-honeypot="bot-field" hidden>
+      <input name="vorname" /><input name="nachname" /><input name="adresse" />
+      <input name="geburtsdatum" type="date" /><input name="telefon" type="tel" />
+      <select name="fahrzeug"><option></option></select>
+      <input name="mietdauer" /><input name="datum-von" type="date" /><input name="datum-bis" type="date" />
+      <textarea name="bemerkung"></textarea>
+    </form>
+    <form name="geschenkkarte" netlify netlify-honeypot="bot-field" hidden>
+      <input name="vorname" /><input name="nachname" /><input name="lieferadresse" />
+      <input name="telefon" type="tel" /><input name="email" type="email" />
+      <input name="betrag" /><textarea name="bemerkung"></textarea>
+    </form>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
